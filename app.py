@@ -24,7 +24,7 @@ class Car:
 		pygame.draw.rect(screen, self.color, (self.x, self.y, self.size, self.size))
 
 
-
+WIDTH, HEIGHT = 500, 500
 
 
 
@@ -32,9 +32,9 @@ import pygame
 
 pygame.init()
 
-screen = pygame.display.set_mode((500, 500), pygame.RESIZABLE)
+screen = pygame.display.set_mode((WIDTH, HEIGHT), pygame.RESIZABLE)
 
-car = Car(0, 0)
+car = Car(WIDTH, HEIGHT)
 
 up, down, right, left = False, False, False, False
 
