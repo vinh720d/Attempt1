@@ -1,4 +1,4 @@
-
+import pygame
 
 class Car:
 	speed = 2
@@ -23,4 +23,3 @@ class Car:
 	def render(self, screen):
 		pygame.draw.rect(screen, self.color, (self.x, self.y, self.size, self.size))
 
-		
