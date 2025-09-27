@@ -1,7 +1,7 @@
 import pygame
 
 class Car:
-	speed = 2
+	speed = 4
 	size = 50
 	color = (255, 0, 0)
 	def __init__(self, x, y):

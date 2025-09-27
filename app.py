@@ -24,6 +24,9 @@ def draw():
 
 running = True
 
+FPS = 60
+clock = pygame.time.Clock()
+
 while running:
 	screen.fill((255, 255, 255))
 
@@ -53,4 +56,5 @@ while running:
 		if event.type == pygame.QUIT:
 			running = False
 	pygame.display.flip()
+	clock.tick(FPS)
 pygame.quit()
